@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>StudyMate AI</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>🎓 StudyMate AI</h1>
+      <p>Your personal AI learning assistant</p>
+    </header>
+
+    <main>
+
+      <div class="welcome">
+        <h2>What would you like to learn today?</h2>
+        <p>Ask a question and let Gemini AI help you.</p>
+      </div>
+
+      <label for="mode">Choose an AI feature:</label>
+
+      <select id="mode">
+        <option value="explain">Explain a Topic</option>
+        <option value="notes">Generate Notes</option>
+        <option value="quiz">Generate MCQs</option>
+        <option value="summary">Summarize Text</option>
+      </select>
+
+      <textarea
+        id="question"
+        placeholder="Enter your question here..."
+        rows="5"></textarea>
+
+      <button id="sendBtn" onclick="askGemini()">
+        Ask Gemini AI
+      </button>
+
+      <div id="loading"></div>
+
+      <section class="answer-section">
+        <h3>AI Response</h3>
+        <div id="answer">
+          Your AI-generated answer will appear here.
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      Powered by Google Gemini API
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
